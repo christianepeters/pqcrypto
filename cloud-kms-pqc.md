@@ -5,7 +5,7 @@ This guide shows how to generate and verify post-quantum digital signatures (ML-
 
 ## Local Workstation pre-requisites (also in Cloud Console)
 
-We need openssl version 3.5+ for ML-DSA support. See these instructions on how to install: [install openssl3.5+](https://github.com/christianepeters/howto/blob/master/openssl.md)
+ML-DSA verification requires `OpenSSL 3.5+` (check with `openssl version`). Ubuntu 26.04 LTS (and 25.10) ships `OpenSSL 3.5+` natively. On older distributions such as Ubuntu 24.04 LTS or Cloud Shell (`OpenSSL 3.0.13`), or on macOS (`LibreSSL`), follow [install openssl3.5+](https://github.com/christianepeters/howto/blob/master/openssl.md).
 
 
 ## Configuration Variables
