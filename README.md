@@ -117,25 +117,26 @@ July 2016
    * [Tink Roadmap](https://developers.google.com/tink/roadmap)
 
 
-### Chrome: from early experiments to ML-KEM rollout in 2024
+### Chrome: from early experiments to E2E Roadmap
 
-* 2016 CECPQ1 Experiment:
-   * https://www.imperialviolet.org/2016/11/28/cecpq1.html
-   * https://en.wikipedia.org/wiki/CECPQ1
+* [Post-Quantum HTTPS Authentication Roadmap](https://www.chromium.org/Home/chromium-security/post-quantum-auth-roadmap/)
+* [Cultivating a robust and efficient quantum-safe HTTPS](https://security.googleblog.com/2026/02/cultivating-robust-and-efficient.html) (Merkle-Tree Certificates)
+* [A new path for Kyber on the web](https://security.googleblog.com/2024/09/a-new-path-for-kyber-on-web.html)
+* [Advancing Our Amazing Bet on Asymmetric Cryptography](https://blog.chromium.org/2024/05/advancing-our-amazing-bet-on-asymmetric.html)
+* [Protecting Chrome Traffic with Hybrid Kyber KEM](https://blog.chromium.org/2023/08/protecting-chrome-traffic-with-hybrid.html)
 * 2019 CECPQ2 Experiment:
    * https://www.imperialviolet.org/2019/10/30/pqsivssl.html
    * https://en.wikipedia.org/wiki/CECPQ2
    * https://blog.cloudflare.com/the-tls-post-quantum-experiment/
-* [Protecting Chrome Traffic with Hybrid Kyber KEM](https://blog.chromium.org/2023/08/protecting-chrome-traffic-with-hybrid.html)
-* [Advancing Our Amazing Bet on Asymmetric Cryptography](https://blog.chromium.org/2024/05/advancing-our-amazing-bet-on-asymmetric.html)
-* [A new path for Kyber on the web](https://security.googleblog.com/2024/09/a-new-path-for-kyber-on-web.html)
-* [Cultivating a robust and efficient quantum-safe HTTPS](https://security.googleblog.com/2026/02/cultivating-robust-and-efficient.html) (Merkle-Tree Certificates)
+* 2016 CECPQ1 Experiment:
+   * https://www.imperialviolet.org/2016/11/28/cecpq1.html
+   * https://en.wikipedia.org/wiki/CECPQ1
 
 
 ### Other products using PQC
 * FIDO keys https://security.googleblog.com/2023/08/toward-quantum-resilient-security-keys.html
 * Open Titan (hardware): https://opensource.googleblog.com/2025/02/fabrication-begins-for-production-opentitan-silicon.html
-
+* Android: https://blog.google/security/security-for-the-quantum-era-implementing-post-quantum-cryptography-in-android/
 
 
 ## PQC elsewhere
@@ -149,7 +150,7 @@ July 2016
 
 ## Quantum Computing Research & Progress
 
-* [Global Risk Institute: 2024 Quantum Threat Timeline Report](https://globalriskinstitute.org/publication/2024-quantum-threat-timeline-report/)
+* [Global Risk Institute: 2025 Quantum Threat Timeline Report](https://globalriskinstitute.org/publication/quantum-threat-timeline-report-2025b/)
 * [Google Quantum AI](https://quantumai.google/quantumcomputer)
    * [Building superconducting and neutral atom quantum computers](https://blog.google/innovation-and-ai/technology/research/neutral-atom-quantum-computers/)
    * [Google Willow](https://blog.google/technology/research/google-willow-quantum-chip/)
