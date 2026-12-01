@@ -35,6 +35,8 @@ Selected links and resources relevant to post-quantum cryptography adoption.
 [Post-Quantum Cryptography Hub](https://cloud.google.com/security/resources/post-quantum-cryptography): 
 Provides content for all levels of technical expertise, including CISOs, security engineers, crypto-savvy folks, and anyone interested in learning more about post-quantum security.
 
+PQC for policy makers and novices: https://publicpolicy.google/security/pqc/
+
 ### Blogs
 * [Announcing quantum-safe key import in Cloud KMS](https://cloud.google.com/blog/products/identity-security/announcing-quantum-safe-key-import-in-cloud-kms?e=48754805)
 August 2026
