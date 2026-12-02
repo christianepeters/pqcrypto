@@ -152,13 +152,18 @@ I will try to maintain this, but I highly recommend monitoring [Google Cloud rel
 | BigQuery JDBC Driver (`google-cloud-bigquery-jdbc`) | [v1.7.0](https://github.com/googleapis/google-cloud-java/blob/main/java-bigquery-jdbc/RELEASE_NOTES.md#170) | | Default TLS 1.3 post-quantum key exchange (`X25519MLKEM768` and `MLKEM1024`) across direct and proxied connections. |
 
 
+### Android
 
+* Android and Google Play: [Android 17 is Here](https://developer.android.com/blog/posts/android-17-is-here#post-quantum-cryptography-pqc) (Android 17 PQC section covering ML-DSA in Android Keystore).
+* Android and Google Play: [The Fourth Beta of Android 17](https://developer.android.com/blog/posts/the-fourth-beta-of-android-17/) (April 2026; hardware-backed ML-DSA-65 and ML-DSA-87 in Android Keystore).
+* Android and Google Play: [The Third Beta of Android 17](https://developer.android.com/blog/posts/the-third-beta-of-android-17/) (March 2026; v3.2 hybrid APK Signature Scheme with ML-DSA).
+* Android: [Security for the Quantum Era: Implementing Post-Quantum Cryptography in Android](https://blog.google/security/security-for-the-quantum-era-implementing-post-quantum-cryptography-in-android/) (March 2026)
 
 
 ### Other products using PQC
 * FIDO keys https://security.googleblog.com/2023/08/toward-quantum-resilient-security-keys.html
 * Open Titan (hardware): https://opensource.googleblog.com/2025/02/fabrication-begins-for-production-opentitan-silicon.html
-* Android: https://blog.google/security/security-for-the-quantum-era-implementing-post-quantum-cryptography-in-android/
+
 
 
 ## PQC elsewhere
