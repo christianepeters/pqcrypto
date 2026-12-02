@@ -134,6 +134,26 @@ July 2016
    * https://www.imperialviolet.org/2016/11/28/cecpq1.html
    * https://en.wikipedia.org/wiki/CECPQ1
 
+### Google Cloud PQC Releases & Documentation
+
+I will try to maintain this, but I highly recommend monitoring [Google Cloud release notes](https://docs.cloud.google.com/release-notes) for the latest updates.
+
+| Product & CLI | Release Notes | Documentation | Short Description (incl. links to my own demos) |
+| :--- | :--- | :--- | :--- |
+| Cloud API Frontends & ALTS | | [Encryption in transit](https://docs.cloud.google.com/docs/security/encryption-in-transit#application-layer) | Default hybrid `ML-KEM` TLS 1.3 key exchange on Google Front Ends (`*.googleapis.com`, see also [googleapis.md](googleapis.md)) and hybrid `ML-KEM` in ALTS. |
+| Google Cloud Client Libraries | Ruby [v1.4.0](https://docs.cloud.google.com/ruby/docs/reference/gapic-common/latest/CHANGELOG#140-2026-09-23), Java HTTP Client [v2.2.0](https://docs.cloud.google.com/java/docs/reference/google-http-client/latest/history) | [C++](https://docs.cloud.google.com/cpp/docs/reference/help/post-quantum-cryptography), [Rust](https://docs.cloud.google.com/rust/docs/post-quantum-cryptography), [PHP](https://docs.cloud.google.com/php/docs/reference/help/getting-started#post-quantum-cryptography-pqc-support), [Ruby](https://docs.cloud.google.com/ruby/docs/reference/gapic-common/latest#post-quantum-key-exchange), [Java PQC guide](https://github.com/googleapis/google-cloud-java/blob/main/docs/post_quantum_cryptography_guide.md), [Java HTTP Client](https://docs.cloud.google.com/java/docs/reference/google-http-client/latest/com.google.api.client.http.javanet), [Swift](https://docs.cloud.google.com/swift/post-quantum-cryptography) | Hybrid post-quantum TLS 1.3 (`X25519MLKEM768`) transport guides and changelogs across client libraries (see also [gcp-client-libraries.md](gcp-client-libraries.md)). |
+| Cloud Load Balancing (+ `gcloud compute`) | [Nov 16, 2026](https://docs.cloud.google.com/load-balancing/docs/release-notes#November_16_2026), SDK [v570.0.0](https://docs.cloud.google.com/sdk/docs/release-notes#57000_2026-05-27) | [Post-quantum TLS](https://docs.cloud.google.com/load-balancing/docs/post-quantum-tls), [Use SSL policies](https://docs.cloud.google.com/load-balancing/docs/use-ssl-policies) | TLS 1.3 `X25519MLKEM768` key exchange for Application and external proxy Network Load Balancers (default-on from Oct 2026 to Oct 2027 with SSL policy opt-out; always enabled without opt-out after Oct 2027). |
+| Compute Engine SSH | | [Post-quantum SSH](https://docs.cloud.google.com/compute/docs/connect/ssh-best-practices/post-quantum-ssh) | Post-quantum SSH key exchange on Compute Engine. |
+| Cloud KMS: Digital signatures (+ `gcloud kms`) | [Jul 16, 2026](https://docs.cloud.google.com/kms/docs/release-notes#July_16_2026), SDK [v561.0.0](https://docs.cloud.google.com/sdk/docs/release-notes#56100_2026-03-17), [v526.0.0](https://docs.cloud.google.com/sdk/docs/release-notes#52600_2025-06-10), [v512.0.0](https://docs.cloud.google.com/sdk/docs/release-notes#51200_2025-02-25) | [PQC signing algorithms](https://docs.cloud.google.com/kms/docs/algorithms#pqc_signing_algorithms), [Digital signatures](https://docs.cloud.google.com/kms/docs/digital-signatures#pqc) | Post-quantum digital signatures (`ML-DSA-44`, `65`, `87`, external-mu variants, and `SLH-DSA-SHA2-128s`, including pre-hash SHA-256; see also [cloud-kms-pqc.md](cloud-kms-pqc.md)). |
+| Cloud KMS: Key encapsulation (+ `gcloud kms`) | [Sep 23, 2025](https://docs.cloud.google.com/kms/docs/release-notes#September_23_2025), SDK [v539.0.0](https://docs.cloud.google.com/sdk/docs/release-notes#53900_2025-09-16) | [Key encapsulation mechanisms](https://docs.cloud.google.com/kms/docs/key-encapsulation-mechanisms) | Post-quantum key encapsulation (`ML-KEM-768`, `ML-KEM-1024`, and hybrid `X-Wing`). |
+| Cloud KMS: Key import | [Aug 6, 2026](https://docs.cloud.google.com/kms/docs/release-notes#August_06_2026) | [Quantum-safe key import](https://docs.cloud.google.com/kms/docs/quantum-safe-key-import) | Quantum-safe key import over HPKE (`X-Wing`, `ML-KEM-768`, `ML-KEM-1024`). |
+| Cloud KMS: PQC insights dashboard | [Jul 7, 2026](https://docs.cloud.google.com/kms/docs/release-notes#July_07_2026) | [Asymmetric PQC insights](https://docs.cloud.google.com/kms/docs/view-pqc-insights) | Asymmetric PQC insights dashboard. |
+| Binary Authorization | [Jul 21, 2026](https://docs.cloud.google.com/binary-authorization/docs/release-notes#July_21_2026) | [Create PQC attestor keys](https://docs.cloud.google.com/binary-authorization/docs/creating-attestors-cli#pqc-keys) | Post-quantum attestor signing keys (`ML-DSA-65`). |
+| BigQuery JDBC Driver (`google-cloud-bigquery-jdbc`) | [v1.7.0](https://github.com/googleapis/google-cloud-java/blob/main/java-bigquery-jdbc/RELEASE_NOTES.md#170) | | Default TLS 1.3 post-quantum key exchange (`X25519MLKEM768` and `MLKEM1024`) across direct and proxied connections. |
+
+
+
+
 
 ### Other products using PQC
 * FIDO keys https://security.googleblog.com/2023/08/toward-quantum-resilient-security-keys.html
@@ -147,7 +167,6 @@ July 2016
 * AWS: https://aws.amazon.com/security/post-quantum-cryptography/
 * Microsoft: https://quantum.microsoft.com/en-us/our-story/quantum-cryptography-overview
 * IBM: https://www.ibm.com/quantum/quantum-safe
-
 
 
 ## Quantum Computing Research & Progress
